@@ -1,6 +1,7 @@
 # Servidor de fotos (Topcoat + PostgreSQL)
 
 Fotos guardadas em `BYTEA` no Postgres, servidas por rotas `/res/{entidade}/{identificador}/{recurso}[/{tamanho}]`.
+<img width="693" height="943" alt="image" src="https://github.com/user-attachments/assets/9f8583ce-4aa3-4787-bcfb-b942d3037c7d" />
 
 ## Requisitos
 - Rust **1.99+** (exigência do `topcoat 0.12.1`; use `rustup update`)
