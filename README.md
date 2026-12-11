@@ -1,4 +1,9 @@
-# Servidor de fotos (Topcoat + PostgreSQL)
+# ATLANTICA
+
+Servidor de fotos (Linux + Topcoat + PostgreSQL)
+FREE TO USE (open source, MIT Licence)
+<img width="568" height="845" alt="image" src="https://github.com/user-attachments/assets/1a9da96f-02b7-4bb8-9a37-ee7fd428404b" />
+
 
 Fotos guardadas em `BYTEA` no Postgres, servidas por rotas `/res/{entidade}/{identificador}/{recurso}[/{tamanho}]`.
 <img width="693" height="943" alt="image" src="https://github.com/user-attachments/assets/9f8583ce-4aa3-4787-bcfb-b942d3037c7d" />
