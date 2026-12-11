@@ -10,10 +10,10 @@ Fotos guardadas em `BYTEA` no Postgres, servidas por rotas `/res/{entidade}/{ide
 ## Rodar
 ```bash
 export DATABASE_URL=postgres://postgres:postgres@localhost:5432/fotos
-export HOST=127.0.0.1 PORT=3000      # opcionais
+export HOST=127.0.0.1 PORT=3077     # opcionais
 cargo run --release
 ```
-Abra http://127.0.0.1:3000/ para a página de upload (arrastar e soltar).
+Abra http://127.0.0.1:3077/ para a página de upload (arrastar e soltar).
 
 ## Rotas
 | Método | Rota | O que faz |
