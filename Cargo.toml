@@ -1,0 +1,12 @@
+[package]
+name = "fotos"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = "1.0.105"
+image = { version = "0.25.10", default-features = false, features = ["jpeg", "png", "gif", "webp"] }
+serde = { version = "1.0.230", features = ["derive"] }
+sqlx = { version = "0.9.1", default-features = false, features = ["runtime-tokio", "postgres", "macros"] }
+tokio = { version = "1.54.1", features = ["rt-multi-thread", "macros"] }
+topcoat = { version = "0.12.1", features = ["multipart"] }
